@@ -1,0 +1,50 @@
+[
+  {
+    "uuid": "4bb2cf14-764b-39d0-84c4-0f59d02930e3",
+    "name": "salaviation",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "f08fad84-9282-3212-9b39-c5feba25ce90",
+    "name": "sal",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "90f81865-81d4-3710-89ee-4adf71c6ee0d",
+    "name": "server_griever",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "443f4ed8-1f72-3067-9e59-7f9ff55d2925",
+    "name": "eekeek",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "f4d10f4c-d0dc-39ee-8ecf-006c32174cbe",
+    "name": "zhen",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "2c0d5168-f7cb-3277-afb4-5b35425c29c4",
+    "name": "how_could_you",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "3b07a850-bb62-3997-90b0-2c47afc4aadb",
+    "name": "eekeek2_0",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "b856497e-2fd2-4266-b04e-fa06f3e72664",
+    "name": "Zhen",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

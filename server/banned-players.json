@@ -1,0 +1,18 @@
+[
+  {
+    "uuid": "90f81865-81d4-3710-89ee-4adf71c6ee0d",
+    "name": "server_griever",
+    "created": "2026-01-24 09:00:15 +0000",
+    "source": "eekeek",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "5e9dedeb-bdcf-3064-b138-d48a928263a7",
+    "name": "server_griefer",
+    "created": "2026-02-03 09:44:40 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]
